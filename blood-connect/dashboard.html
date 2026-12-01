@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en">
+    <head><meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dashboard | Blood Connect</title>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+    </head>
+    <body>
+<header class="site-header"><a class="logo" href="index.html">♡ Blood
+    <span>Connect</span>
+</a><nav class="nav"><a href="index.html">Home</a>
+    <a href="donor-register.html">Donor registration</a>
+    <a href="seeker-register.html">Seeker registration</a>
+    <a href="find-blood.html">Find blood</a><a class="active" href="dashboard.html">Dashboard</a>
+    <a href="requests.html">Requests</a></nav></header>
+<main class="page-wrap"><div class="section-heading">
+    <h1>Registration dashboard</h1><p>View your saved profile, verified donations, points and pass claim history.</p></div>
+<form class="form-card" id="dashboardForm"><div class="field"><label for="registeredId">Registered ID *</label>
+    <input id="registeredId" name="registeredId" required minlength="10" maxlength="40" pattern="(DONOR|SEEKER)-[0-9]+-[0-9]{3}" placeholder="e.g. DONOR/SEEKER-1234567890123-123" title="Enter the complete Donor ID or Seeker ID from registration"></div><button class="btn full" type="submit">View my dashboard</button></form>
+<div id="dashboardOutput" class="hidden" style="margin-top:25px" aria-live="polite"></div>
+<div class="notice">Points are added only after an admin approves a completed and verified donation. Pass claim dates and referral codes are saved automatically in your donor dashboard.</div><div class="page-links"><a class="btn btn-secondary" href="find-blood.html">Find blood</a><a class="btn btn-secondary" href="requests.html">Track requests</a></div></main><footer class="site-footer"><h2>♡ Blood Connect</h2><p>Every Drop Counts. Every Life Matters.</p></footer></body></html>

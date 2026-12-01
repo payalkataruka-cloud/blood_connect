@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin Review | Blood Connect</title><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head><body>
+<header class="site-header"><a class="logo" href="index.html">♡ Blood<span>Connect</span></a><nav class="nav"><a href="index.html">Home</a><a href="find-blood.html">Find blood</a><a href="requests.html">Track requests</a><a href="dashboard.html">Dashboard</a><a class="active" href="admin.html">Admin</a></nav></header>
+<main class="page-wrap"><div class="section-heading"><div class="eyebrow">ADMINISTRATION</div><h1>Admin dashboard & records</h1><p>View every donor and seeker registration, monitor requests, and approve only completed and verified donations.</p></div>
+<form class="form-card" id="adminLogin">
+  <h2>Admin access</h2>
+  <div class="field"><label for="adminPin">PIN *</label><input id="adminPin" name="pin" type="password" required minlength="4" maxlength="4" pattern="[0-9]{4}" inputmode="numeric" placeholder="Enter 4-digit PIN"></div><button class="btn full" type="submit">Open admin panel</button><div id="adminLoginMessage" class="form-error" aria-live="polite"></div></form>
+<section id="adminWorkspace" class="hidden" style="margin-top:30px"><div class="notice"><b>Important admin rule:</b> Clicking “Approve verified donation” records the approval date and awards points once: Regular = 10 points; Emergency = 20 points. A repeated click cannot award duplicate points. Only use this after confirming that the donation actually took place and was medically/administratively verified.</div><div class="section-heading"><h2>Admin overview</h2><p>Live counts update from the saved registrations and requests in this browser.</p></div><div id="adminStats" class="stats" aria-live="polite"></div><div class="section-heading" style="margin-top:30px"><h2>Pending and reviewed requests</h2></div><div id="adminRequests"></div>
+  <section class="card" style="margin-top:28px">
+    <div class="section-heading">
+      <h2>Registered donor records</h2>
+      <p>All donor registration details saved in this browser.</p></div>
+    <div id="adminDonorRecords"></div>
+  </section>
+  <section class="card" style="margin-top:20px">
+    <div class="section-heading">
+      <h2>Registered seeker records</h2><p>All seeker registration details saved in this browser.</p></div>
+    <div id="adminSeekerRecords"></div>
+  </section>
+  <section class="card" style="margin-top:20px">
+    <div class="section-heading">
+      <h2>Complete request register</h2>
+      <p>All pending, accepted and rejected requests, including their dates and credited points.</p></div>
+    <div id="adminRequestRecords"></div>
+  </section>
+</section>
+<div class="page-links"><a class="btn btn-secondary" href="dashboard.html">Open donor dashboard</a><a class="btn btn-secondary" href="requests.html">Track seeker requests</a></div></main><footer class="site-footer"><h2>♡ Blood Connect</h2><p>Every Drop Counts. Every Life Matters.</p>
+</footer></body></html>

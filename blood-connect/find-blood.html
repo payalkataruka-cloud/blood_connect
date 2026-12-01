@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head><meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Find Blood | Blood Connect</title><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head><body>
+<header class="site-header"><a class="logo" href="index.html">♡ Blood<span>Connect</span></a><nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="donor-register.html">Become a donor</a>
+    <a href="seeker-register.html">Seeker registration</a>
+    <a class="active" href="find-blood.html">Find blood</a>
+    <a href="requests.html">Track requests</a>
+    <a href="dashboard.html">Dashboard</a>
+</nav></header>
+<main class="page-wrap">
+    <div class="section-heading">
+        <div class="eyebrow">FIND YOUR CONNECTION</div>
+        <h1>Find blood near you</h1><p>Search registered donors by blood group and location. Contact details remain hidden until a request is approved.</p></div>
+<form class="form-card" id="donorSearchForm">
+    <div class="field-grid"><div class="field">
+        <label for="searchBlood">Blood group *</label>
+        <select id="searchBlood" name="blood" required>
+            <option value="">Select blood group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option><option>O+</option><option>O-</option></select></div><div class="field"><label for="searchArea">City / local area *</label><input id="searchArea" name="area" required minlength="2" maxlength="80" placeholder="Enter area or city"></div><div class="field full"><label for="searchAvailability">Availability</label><select id="searchAvailability" name="availability"><option value="">Any availability</option><option value="Available">Available only</option><option value="Unavailable">Unavailable</option></select></div></div><button class="btn full" type="submit">Search donors</button></form>
+<div id="donorSearchResults" class="cards" style="margin-top:25px" aria-live="polite"><div class="empty">Choose a blood group and enter an area, then select <b>Search donors</b>.</div></div>
+<section id="requestPanel" class="form-card hidden" style="margin-top:28px">
+    <h2>Send a blood request</h2><p class="form-intro">Enter the Seeker ID you received after registration. Your request will be reviewed by the demo admin.</p>
+    <form id="sendRequestForm">
+    <input type="hidden" name="donorId" id="selectedDonorId">
+    <div class="field"><label for="requestSeekerId">Your Seeker ID *</label>
+        <input id="requestSeekerId" name="seekerId" required minlength="10" maxlength="40" pattern="SEEKER-[0-9]+-[0-9]{3}" inputmode="text" autocomplete="off" placeholder="SEEKER-1234567890123-123" title="Enter the complete Seeker ID from registration"></div><button class="btn full" type="submit">Submit request</button><div id="requestMessage" class="alert hidden" aria-live="polite"></div></form></section>
+<section style="margin-top:45px"><div class="section-heading">
+
+</main><footer class="site-footer">
+    <h2>♡ Blood Connect</h2><p>Every Drop Counts. Every Life Matters.</p>
+</footer></body></html>
